@@ -1,0 +1,23 @@
+Features
+- Create customer invoices.
+- Add multiple products or services to an invoice.
+- Automatically calculate subtotal, tax, and grand total.
+- Generate unique invoice numbers.
+- View all invoices.
+- Search invoices by customer name or invoice ID.
+- Update payment status.
+- Delete invoices.
+- Save invoice records in JSON.
+- Generate professional PDF invoices.
+
+1. Folder structure:
+Personal_Invoice_Generator/
+│
+├── main.py
+├── invoice_manager.py
+├── storage.py
+├── pdf_generator.py
+├── invoices.json
+├── requirements.txt
+├── .gitignore
+└── README.md
